@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌏 Arab & Asia Friends - Cultural Exchange Community</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .arabic { font-family: 'Noto Sans Arabic', sans-serif; }
+        .korean { font-family: 'Noto Sans KR', sans-serif; }
+        .chinese { font-family: 'Noto Sans SC', sans-serif; }
+        .japanese { font-family: 'Noto Sans JP', sans-serif; }
+        .thai { font-family: 'Noto Sans Thai', sans-serif; }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .pulse-glow {
+            animation: pulse-glow 2s infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+            50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.8); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .language-btn {
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .language-btn:hover {
+            border-color: rgba(255, 255, 255, 0.5);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .language-btn.active {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+    </style>
+</head>
+<body class="min-h-screen gradient-bg">
+    <!-- Language Selector -->
+    <div class="fixed top-4 right-4 z-50">
+        <div class="glass-card rounded-2xl p-2">
+            <div class="flex flex-wrap gap-2">
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium active" data-lang="en">🇺🇸 EN</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="ar">🇸🇦 AR</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="ko">🇰🇷 KO</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="ph">🇵🇭 PH</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="jp">🇯🇵 JP</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="id">🇮🇩 ID</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="th">🇹🇭 TH</button>
+                <button class="language-btn px-3 py-2 rounded-lg text-white text-sm font-medium" data-lang="zh">🇨🇳 ZH</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="text-center py-12 px-4">
+        <div class="max-w-4xl mx-auto fade-in">
+            <div class="text-6xl md:text-8xl mb-6">🌏💫</div>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4" data-translate="title">
+                Arab & Asia Friends
+            </h1>
+            <p class="text-xl md:text-2xl text-white/90 font-light" data-translate="subtitle">
+                Cultural Exchange & Friendship Community
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 pb-12">
+        <!-- Hero Section -->
+        <div class="text-center mb-16 fade-in">
+            <div class="glass-card rounded-3xl p-8 md:p-12 mb-8 hover-lift">
+                <div class="text-6xl md:text-7xl mb-6">🤝</div>
+                <h2 class="text-3xl md:text-4xl font-semibold text-white mb-6" data-translate="hero-title">
+                    Connect Across Cultures
+                </h2>
+                <p class="text-lg text-white/80 mb-8 max-w-2xl mx-auto leading-relaxed" data-translate="hero-description">
+                    Join our vibrant community where Arabs and Asians meet, share cultures, and build lasting friendships. Experience the joy of cross-cultural connections in a safe and welcoming environment.
+                </p>
+                
+                <!-- Channel Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                    <a href="https://t.me/Arab_Asia" target="_blank" class="inline-block">
+                        <button class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-4 px-8 rounded-full transition-all duration-300 pulse-glow shadow-lg" data-translate="join-public">
+                            📢 Join Public Channel
+                        </button>
+                    </a>
+                </div>
+
+                <!-- Gift Section -->
+                <div class="glass-card rounded-2xl p-6 mb-8 border-2 border-yellow-400/30 bg-gradient-to-r from-yellow-400/10 to-orange-400/10">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🎁✨</div>
+                        <h3 class="text-2xl font-bold text-white mb-4" data-translate="gift-title">
+                            🎉 هدايا حصرية ومجموعة سرية!
+                        </h3>
+                        <p class="text-white/90 text-lg mb-4 leading-relaxed" data-translate="gift-description">
+                            كل عضو ينضم إلى قناتنا ويتم التحقق منه من قبل مشرفي القناة، يحصل على هدية تيليجرام حصرية مميزة! بالإضافة إلى رابط خاص للدخول إلى مجموعتنا السرية VIP التي تحتوي على محتوى مميز، أنشطة حصرية، ودردشة مباشرة مع الأعضاء المميزين.
+                        </p>
+                        <div class="bg-white/10 rounded-xl p-4 mb-4">
+                            <div class="text-purple-200 font-semibold mb-2">🔐 المجموعة السرية VIP</div>
+                            <p class="text-white/80 text-sm leading-relaxed" data-translate="secret-info">
+                                بعد التحقق من عضويتك، ستحصل على رابط خاص للانضمام إلى مجموعتنا السرية حيث يمكنك الاستمتاع بمحتوى ثقافي حصري، فعاليات خاصة، شراكات تبادل لغوي، وبرنامج الإرشاد الثقافي مع أعضاء من مختلف البلدان العربية والآسيوية.
+                            </p>
+                        </div>
+                        <div class="text-sm text-yellow-200 font-medium" data-translate="gift-note">
+                            ⭐ التحقق من قبل المشرفين مطلوب • هدايا حصرية • مزايا VIP
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Channel Description -->
+                <div class="glass-card rounded-2xl p-6 max-w-3xl mx-auto">
+                    <h3 class="text-xl font-semibold text-white mb-4" data-translate="channel-title">
+                        📺 Channel Content
+                    </h3>
+                    <p class="text-white/80 leading-relaxed" data-translate="channel-description">
+                        Our channel features daily cultural exchanges, friendship opportunities, language practice, traditional celebrations, food sharing, travel stories, and fun interactive activities between Arab and Asian communities. Join thousands of members already connecting across borders!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="grid md:grid-cols-3 gap-8 mb-16">
+            <!-- Cultural Exchange -->
+            <div class="glass-card rounded-2xl p-6 hover-lift fade-in">
+                <div class="text-4xl mb-4">🌍</div>
+                <h3 class="text-xl font-semibold text-white mb-3" data-translate="feature1-title">Cultural Exchange</h3>
+                <p class="text-white/80" data-translate="feature1-desc">
+                    Share traditions, festivals, cuisines, and customs from Arab and Asian cultures in an interactive environment.
+                </p>
+            </div>
+
+            <!-- Safe Community -->
+            <div class="glass-card rounded-2xl p-6 hover-lift fade-in">
+                <div class="text-4xl mb-4">🛡️</div>
+                <h3 class="text-xl font-semibold text-white mb-3" data-translate="feature2-title">Safe Environment</h3>
+                <p class="text-white/80" data-translate="feature2-desc">
+                    Moderated community with verified members ensuring respectful and meaningful connections.
+                </p>
+            </div>
+
+            <!-- Fun Activities -->
+            <div class="glass-card rounded-2xl p-6 hover-lift fade-in">
+                <div class="text-4xl mb-4">🎉</div>
+                <h3 class="text-xl font-semibold text-white mb-3" data-translate="feature3-title">Fun & Entertainment</h3>
+                <p class="text-white/80" data-translate="feature3-desc">
+                    Games, contests, virtual events, and interactive activities to make friendships naturally.
+                </p>
+            </div>
+        </div>
+
+        <!-- Languages Section -->
+        <div class="glass-card rounded-3xl p-8 mb-16 hover-lift fade-in">
+            <h3 class="text-2xl font-semibold text-white text-center mb-8" data-translate="languages-title">
+                🗣️ Supported Languages
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇺🇸</div>
+                    <div class="text-white font-medium">English</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇸🇦</div>
+                    <div class="text-white font-medium">العربية</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇰🇷</div>
+                    <div class="text-white font-medium">한국어</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇵🇭</div>
+                    <div class="text-white font-medium">Filipino</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇯🇵</div>
+                    <div class="text-white font-medium">日本語</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇮🇩</div>
+                    <div class="text-white font-medium">Bahasa</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇹🇭</div>
+                    <div class="text-white font-medium">ไทย</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-2xl mb-2">🇨🇳</div>
+                    <div class="text-white font-medium">中文</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="glass-card rounded-3xl p-8 mb-16 hover-lift fade-in">
+            <h3 class="text-2xl font-semibold text-white text-center mb-8" data-translate="stats-title">📊 Community Stats</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-white counter" data-target="15000" data-suffix="K+">0</div>
+                    <div class="text-white/80" data-translate="stat1">Active Members</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white counter" data-target="25" data-suffix="+">0</div>
+                    <div class="text-white/80" data-translate="stat2">Countries</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white counter" data-target="500" data-suffix="+">0</div>
+                    <div class="text-white/80" data-translate="stat3">Daily Connections</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white counter" data-target="8" data-suffix="">0</div>
+                    <div class="text-white/80" data-translate="stat4">Languages</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final CTA -->
+        <div class="text-center fade-in">
+            <div class="glass-card rounded-3xl p-8 md:p-12 hover-lift">
+                <div class="text-5xl mb-4">🚀</div>
+                <h3 class="text-3xl font-bold text-white mb-4" data-translate="cta-title">Ready to Connect?</h3>
+                <p class="text-white/90 text-lg mb-8 max-w-2xl mx-auto" data-translate="cta-description">
+                    Join thousands of Arabs and Asians who have found amazing friendships and cultural connections. Your next best friend might be just one click away!
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://t.me/Arab_Asia" target="_blank" class="inline-block">
+                        <button class="bg-gradient-to-r from-green-400 to-blue-500 hover:from-green-500 hover:to-blue-600 text-white font-semibold py-4 px-8 rounded-full transition-all duration-300 shadow-lg" data-translate="start-journey">
+                            Start Your Journey ✨
+                        </button>
+                    </a>
+                    <button class="bg-transparent border-2 border-white text-white font-semibold py-4 px-8 rounded-full hover:bg-white hover:text-gray-800 transition-all duration-300" data-translate="learn-more">
+                        Learn More 📖
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 px-4">
+        <div class="max-w-4xl mx-auto">
+            <p class="text-white/60 mb-4" data-translate="footer-text">
+                Building bridges between cultures, one friendship at a time 🌉
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Translation data
+        const translations = {
+            en: {
+                title: "Arab & Asia Friends",
+                subtitle: "Cultural Exchange & Friendship Community",
+                "hero-title": "Connect Across Cultures",
+                "hero-description": "Join our vibrant community where Arabs and Asians meet, share cultures, and build lasting friendships. Experience the joy of cross-cultural connections in a safe and welcoming environment.",
+                "join-public": "📢 Join Public Channel",
+                "gift-title": "🎉 Exclusive Gifts & Secret Group!",
+                "gift-description": "Every member who joins our channel and gets verified by our moderators receives an exclusive Telegram gift! Plus, you'll get a special link to access our secret VIP group with premium content, exclusive activities, and direct chat with distinguished members.",
+                "secret-info": "After verification, you'll receive a special link to join our secret group where you can enjoy exclusive cultural content, special events, language exchange partnerships, and cultural mentorship program with members from various Arab and Asian countries.",
+                "gift-note": "⭐ Moderator verification required • Exclusive gifts • VIP benefits",
+
+                "channel-title": "📺 Channel Content",
+                "channel-description": "Our channels feature daily cultural exchanges, friendship opportunities, language practice, traditional celebrations, food sharing, travel stories, and fun interactive activities between Arab and Asian communities. Join thousands of members already connecting across borders!",
+                "feature1-title": "Cultural Exchange",
+                "feature1-desc": "Share traditions, festivals, cuisines, and customs from Arab and Asian cultures in an interactive environment.",
+                "feature2-title": "Safe Environment",
+                "feature2-desc": "Moderated community with verified members ensuring respectful and meaningful connections.",
+                "feature3-title": "Fun & Entertainment",
+                "feature3-desc": "Games, contests, virtual events, and interactive activities to make friendships naturally.",
+                "languages-title": "🗣️ Supported Languages",
+                "stats-title": "📊 Community Stats",
+                "stat1": "Active Members",
+                "stat2": "Countries",
+                "stat3": "Daily Connections",
+                "stat4": "Languages",
+                "cta-title": "Ready to Connect?",
+                "cta-description": "Join thousands of Arabs and Asians who have found amazing friendships and cultural connections. Your next best friend might be just one click away!",
+                "start-journey": "Start Your Journey ✨",
+                "learn-more": "Learn More 📖",
+                "footer-text": "Building bridges between cultures, one friendship at a time 🌉"
+            },
+            ar: {
+                title: "أصدقاء العرب وآسيا",
+                subtitle: "مجتمع التبادل الثقافي والصداقة",
+                "hero-title": "تواصل عبر الثقافات",
+                "hero-description": "انضم إلى مجتمعنا النابض بالحياة حيث يلتقي العرب والآسيويون، ويتبادلون الثقافات، ويبنون صداقات دائمة. اختبر فرحة التواصل عبر الثقافات في بيئة آمنة ومرحبة.",
+                "join-public": "📢 انضم للقناة العامة",
+                "gift-title": "🎉 هدايا حصرية ومجموعة سرية!",
+                "gift-description": "كل عضو ينضم إلى قناتنا ويتم التحقق منه من قبل مشرفي القناة، يحصل على هدية تيليجرام حصرية مميزة! بالإضافة إلى رابط خاص للدخول إلى مجموعتنا السرية VIP التي تحتوي على محتوى مميز، أنشطة حصرية، ودردشة مباشرة مع الأعضاء المميزين.",
+                "secret-info": "بعد التحقق من عضويتك، ستحصل على رابط خاص للانضمام إلى مجموعتنا السرية حيث يمكنك الاستمتاع بمحتوى ثقافي حصري، فعاليات خاصة، شراكات تبادل لغوي، وبرنامج الإرشاد الثقافي مع أعضاء من مختلف البلدان العربية والآسيوية.",
+                "gift-note": "⭐ التحقق من قبل المشرفين مطلوب • هدايا حصرية • مزايا VIP",
+
+                "channel-title": "📺 محتوى القناة",
+                "channel-description": "تتميز قنواتنا بالتبادل الثقافي اليومي، وفرص الصداقة، وممارسة اللغة، والاحتفالات التقليدية، ومشاركة الطعام، وقصص السفر، والأنشطة التفاعلية الممتعة بين المجتمعات العربية والآسيوية. انضم إلى آلاف الأعضاء الذين يتواصلون عبر الحدود!",
+                "feature1-title": "التبادل الثقافي",
+                "feature1-desc": "شارك التقاليد والمهرجانات والمأكولات والعادات من الثقافات العربية والآسيوية في بيئة تفاعلية.",
+                "feature2-title": "بيئة آمنة",
+                "feature2-desc": "مجتمع مُراقب مع أعضاء موثقين يضمن اتصالات محترمة وذات معنى.",
+                "feature3-title": "المرح والترفيه",
+                "feature3-desc": "ألعاب ومسابقات وفعاليات افتراضية وأنشطة تفاعلية لتكوين صداقات بشكل طبيعي.",
+                "languages-title": "🗣️ اللغات المدعومة",
+                "stats-title": "📊 إحصائيات المجتمع",
+                "stat1": "عضو نشط",
+                "stat2": "دولة",
+                "stat3": "اتصال يومي",
+                "stat4": "لغة",
+                "cta-title": "جاهز للتواصل؟",
+                "cta-description": "انضم إلى آلاف العرب والآسيويين الذين وجدوا صداقات مذهلة وروابط ثقافية. صديقك القادم قد يكون على بُعد نقرة واحدة!",
+                "start-journey": "ابدأ رحلتك ✨",
+                "learn-more": "اعرف المزيد 📖",
+                "footer-text": "نبني جسور بين الثقافات، صداقة واحدة في كل مرة 🌉"
+            },
+            ko: {
+                title: "아랍 & 아시아 친구들",
+                subtitle: "문화 교류 및 우정 커뮤니티",
+                "hero-title": "문화를 넘나드는 연결",
+                "hero-description": "아랍인과 아시아인이 만나 문화를 공유하고 지속적인 우정을 쌓는 활기찬 커뮤니티에 참여하세요. 안전하고 환영받는 환경에서 문화 간 연결의 기쁨을 경험하세요.",
+                "join-public": "📢 공개 채널 참여",
+
+                "channel-title": "📺 채널 콘텐츠",
+                "channel-description": "우리 채널은 일일 문화 교류, 우정 기회, 언어 연습, 전통 축하, 음식 공유, 여행 이야기, 그리고 아랍과 아시아 커뮤니티 간의 재미있는 상호작용 활동을 특징으로 합니다. 이미 국경을 넘나들며 연결되고 있는 수천 명의 회원들과 함께하세요!",
+                "feature1-title": "문화 교류",
+                "feature1-desc": "상호작용 환경에서 아랍과 아시아 문화의 전통, 축제, 요리, 관습을 공유하세요.",
+                "feature2-title": "안전한 환경",
+                "feature2-desc": "검증된 회원들과 함께하는 관리된 커뮤니티로 존중하고 의미 있는 연결을 보장합니다.",
+                "feature3-title": "재미와 엔터테인먼트",
+                "feature3-desc": "게임, 콘테스트, 가상 이벤트, 그리고 자연스럽게 우정을 만드는 상호작용 활동들.",
+                "languages-title": "🗣️ 지원 언어",
+                "stats-title": "📊 커뮤니티 통계",
+                "stat1": "활성 회원",
+                "stat2": "국가",
+                "stat3": "일일 연결",
+                "stat4": "언어",
+                "cta-title": "연결할 준비가 되셨나요?",
+                "cta-description": "놀라운 우정과 문화적 연결을 찾은 수천 명의 아랍인과 아시아인들과 함께하세요. 당신의 다음 베스트 프렌드는 클릭 한 번 거리에 있을지도 모릅니다!",
+                "start-journey": "여정을 시작하세요 ✨",
+                "learn-more": "더 알아보기 📖",
+                "footer-text": "한 번에 하나의 우정으로 문화 간 다리를 건설합니다 🌉"
+            },
+            ph: {
+                title: "Arab & Asia Friends",
+                subtitle: "Komunidad ng Palitan ng Kultura at Pagkakaibigan",
+                "hero-title": "Kumukonekta sa Iba't Ibang Kultura",
+                "hero-description": "Sumali sa aming masigla na komunidad kung saan nagkikita ang mga Arab at Asyano, nagbabahagi ng kultura, at bumubuo ng pangmatagalang pagkakaibigan. Maranasan ang kagalakan ng koneksyon sa iba't ibang kultura sa ligtas at malugod na kapaligiran.",
+                "join-public": "📢 Sumali sa Public Channel",
+
+                "channel-title": "📺 Nilalaman ng Channel",
+                "channel-description": "Ang aming mga channel ay nagtatampok ng araw-araw na palitan ng kultura, pagkakataon sa pagkakaibigan, pagsasanay sa wika, tradisyonal na pagdiriwang, pagbabahagi ng pagkain, mga kuwento sa paglalakbay, at masasayang interactive na aktibidad sa pagitan ng Arab at Asian na komunidad. Sumali sa libu-libong miyembro na kumukonekta na sa iba't ibang bansa!",
+                "feature1-title": "Palitan ng Kultura",
+                "feature1-desc": "Ibahagi ang mga tradisyon, pista, lutuin, at kaugalian mula sa Arab at Asian na kultura sa interactive na kapaligiran.",
+                "feature2-title": "Ligtas na Kapaligiran",
+                "feature2-desc": "Binabantayang komunidad na may mga verified na miyembro na nagsisiguro ng magalang at makabuluhang koneksyon.",
+                "feature3-title": "Kasiyahan at Libangan",
+                "feature3-desc": "Mga laro, paligsahan, virtual na kaganapan, at interactive na aktibidad para sa natural na pagkakaibigan.",
+                "languages-title": "🗣️ Suportadong Wika",
+                "stats-title": "📊 Estadistika ng Komunidad",
+                "stat1": "Aktibong Miyembro",
+                "stat2": "Bansa",
+                "stat3": "Araw-araw na Koneksyon",
+                "stat4": "Wika",
+                "cta-title": "Handa na Bang Kumukonekta?",
+                "cta-description": "Sumali sa libu-libong Arab at Asyano na nakahanap ng kahanga-hangang pagkakaibigan at kultural na koneksyon. Ang inyong susunod na best friend ay maaaring isang click lang ang layo!",
+                "start-journey": "Simulan ang Inyong Paglalakbay ✨",
+                "learn-more": "Matuto Pa 📖",
+                "footer-text": "Gumagawa ng tulay sa pagitan ng mga kultura, isang pagkakaibigan sa bawat pagkakataon 🌉"
+            },
+            jp: {
+                title: "アラブ・アジア友達",
+                subtitle: "文化交流と友情のコミュニティ",
+                "hero-title": "文化を超えたつながり",
+                "hero-description": "アラブ人とアジア人が出会い、文化を共有し、永続的な友情を築く活気あるコミュニティに参加しましょう。安全で歓迎的な環境で異文化間のつながりの喜びを体験してください。",
+                "join-public": "📢 公開チャンネルに参加",
+
+                "channel-title": "📺 チャンネルコンテンツ",
+                "channel-description": "私たちのチャンネルでは、日々の文化交流、友情の機会、言語練習、伝統的な祝祭、食べ物の共有、旅行の話、そしてアラブとアジアのコミュニティ間の楽しいインタラクティブな活動を特集しています。すでに国境を越えてつながっている何千人ものメンバーと一緒に参加しましょう！",
+                "feature1-title": "文化交流",
+                "feature1-desc": "インタラクティブな環境でアラブとアジアの文化の伝統、祭り、料理、習慣を共有しましょう。",
+                "feature2-title": "安全な環境",
+                "feature2-desc": "検証されたメンバーとの管理されたコミュニティで、敬意ある意味のあるつながりを保証します。",
+                "feature3-title": "楽しさとエンターテイメント",
+                "feature3-desc": "ゲーム、コンテスト、バーチャルイベント、そして自然に友情を作るインタラクティブな活動。",
+                "languages-title": "🗣️ サポート言語",
+                "stats-title": "📊 コミュニティ統計",
+                "stat1": "アクティブメンバー",
+                "stat2": "国",
+                "stat3": "日々のつながり",
+                "stat4": "言語",
+                "cta-title": "つながる準備はできましたか？",
+                "cta-description": "素晴らしい友情と文化的つながりを見つけた何千人ものアラブ人とアジア人に参加しましょう。あなたの次の親友はクリック一つの距離にいるかもしれません！",
+                "start-journey": "旅を始めましょう ✨",
+                "learn-more": "詳しく学ぶ 📖",
+                "footer-text": "一度に一つの友情で文化間の橋を築いています 🌉"
+            },
+            id: {
+                title: "Teman Arab & Asia",
+                subtitle: "Komunitas Pertukaran Budaya & Persahabatan",
+                "hero-title": "Terhubung Lintas Budaya",
+                "hero-description": "Bergabunglah dengan komunitas yang hidup di mana orang Arab dan Asia bertemu, berbagi budaya, dan membangun persahabatan yang langgeng. Rasakan kegembiraan koneksi lintas budaya dalam lingkungan yang aman dan ramah.",
+                "join-public": "📢 Gabung Channel Publik",
+
+                "channel-title": "📺 Konten Channel",
+                "channel-description": "Channel kami menampilkan pertukaran budaya harian, kesempatan persahabatan, latihan bahasa, perayaan tradisional, berbagi makanan, cerita perjalanan, dan aktivitas interaktif yang menyenangkan antara komunitas Arab dan Asia. Bergabunglah dengan ribuan anggota yang sudah terhubung lintas negara!",
+                "feature1-title": "Pertukaran Budaya",
+                "feature1-desc": "Bagikan tradisi, festival, masakan, dan adat istiadat dari budaya Arab dan Asia dalam lingkungan interaktif.",
+                "feature2-title": "Lingkungan Aman",
+                "feature2-desc": "Komunitas yang dimoderasi dengan anggota terverifikasi memastikan koneksi yang bermakna dan penuh hormat.",
+                "feature3-title": "Kesenangan & Hiburan",
+                "feature3-desc": "Permainan, kontes, acara virtual, dan aktivitas interaktif untuk membuat persahabatan secara alami.",
+                "languages-title": "🗣️ Bahasa yang Didukung",
+                "stats-title": "📊 Statistik Komunitas",
+                "stat1": "Anggota Aktif",
+                "stat2": "Negara",
+                "stat3": "Koneksi Harian",
+                "stat4": "Bahasa",
+                "cta-title": "Siap untuk Terhubung?",
+                "cta-description": "Bergabunglah dengan ribuan orang Arab dan Asia yang telah menemukan persahabatan luar biasa dan koneksi budaya. Sahabat terbaik Anda berikutnya mungkin hanya berjarak satu klik!",
+                "start-journey": "Mulai Perjalanan Anda ✨",
+                "learn-more": "Pelajari Lebih Lanjut 📖",
+                "footer-text": "Membangun jembatan antar budaya, satu persahabatan pada satu waktu 🌉"
+            },
+            th: {
+                title: "เพื่อนอาหรับและเอเชีย",
+                subtitle: "ชุมชนแลกเปลี่ยนวัฒนธรรมและมิตรภาพ",
+                "hero-title": "เชื่อมต่อข้ามวัฒนธรรม",
+                "hero-description": "เข้าร่วมชุมชนที่มีชีวิتชีวาของเราที่ชาวอาหรับและเอเชียพบกัน แบ่งปันวัฒนธรรม และสร้างมิตรภาพที่ยั่งยืน สัมผัสความสุขของการเชื่อมต่อข้ามวัฒนธรรมในสภาพแวดล้อมที่ปลอดภัยและเป็นมิตร",
+                "join-public": "📢 เข้าร่วมช่องสาธารณะ",
+
+                "channel-title": "📺 เนื้อหาช่อง",
+                "channel-description": "ช่องของเรามีการแลกเปลี่ยนวัฒนธรรมรายวัน โอกาสมิตรภาพ การฝึกภาษา การเฉลิมฉลองแบบดั้งเดิม การแบ่งปันอาหาร เรื่องราวการเดินทาง และกิจกรรมโต้ตอบที่สนุกสนานระหว่างชุมชนอาหรับและเอเชีย เข้าร่วมกับสมาชิกหลายพันคนที่เชื่อมต่อข้ามพรมแดนแล้ว!",
+                "feature1-title": "แลกเปลี่ยนวัฒนธรรม",
+                "feature1-desc": "แบ่งปันประเพณี เทศกาล อาหาร และขนบธรรมเนียมจากวัฒนธรรมอาหรับและเอเชียในสภาพแวดล้อมแบบโต้ตอบ",
+                "feature2-title": "สภาพแวดล้อมที่ปลอดภัย",
+                "feature2-desc": "ชุมชนที่มีการดูแลกับสมาชิกที่ได้รับการยืนยันเพื่อให้มั่นใจในการเชื่อมต่อที่มีความหมายและเคารพซึ่งกันและกัน",
+                "feature3-title": "ความสนุกและความบันเทิง",
+                "feature3-desc": "เกม การแข่งขัน กิจกรรมเสมือนจริง และกิจกรรมโต้ตอบเพื่อสร้างมิตรภาพอย่างเป็นธรรมชาติ",
+                "languages-title": "🗣️ ภาษาที่รองรับ",
+                "stats-title": "📊 สถิติชุมชน",
+                "stat1": "สมาชิกที่ใช้งานอยู่",
+                "stat2": "ประเทศ",
+                "stat3": "การเชื่อมต่อรายวัน",
+                "stat4": "ภาษา",
+                "cta-title": "พร้อมที่จะเชื่อมต่อแล้วหรือยัง?",
+                "cta-description": "เข้าร่วมกับชาวอาหรับและเอเชียหลายพันคนที่ได้พบมิตรภาพที่น่าทึ่งและการเชื่อมต่อทางวัฒนธรรม เพื่อนที่ดีที่สุดคนต่อไปของคุณอาจอยู่ห่างแค่คลิกเดียว!",
+                "start-journey": "เริ่มต้นการเดินทางของคุณ ✨",
+                "learn-more": "เรียนรู้เพิ่มเติม 📖",
+                "footer-text": "สร้างสะพานเชื่อมระหว่างวัฒนธรรม หนึ่งมิตรภาพในแต่ละครั้ง 🌉"
+            },
+            zh: {
+                title: "阿拉伯与亚洲朋友",
+                subtitle: "文化交流与友谊社区",
+                "hero-title": "跨文化连接",
+                "hero-description": "加入我们充满活力的社区，阿拉伯人和亚洲人在这里相遇、分享文化、建立持久的友谊。在安全友好的环境中体验跨文化连接的快乐。",
+                "join-public": "📢 加入公共频道",
+
+                "channel-title": "📺 频道内容",
+                "channel-description": "我们的频道以日常文化交流、友谊机会、语言练习、传统庆祝、美食分享、旅行故事以及阿拉伯和亚洲社区之间有趣的互动活动为特色。加入已经跨越国界连接的数千名成员！",
+                "feature1-title": "文化交流",
+                "feature1-desc": "在互动环境中分享阿拉伯和亚洲文化的传统、节日、美食和习俗。",
+                "feature2-title": "安全环境",
+                "feature2-desc": "有经过验证成员的受监管社区，确保尊重和有意义的连接。",
+                "feature3-title": "乐趣与娱乐",
+                "feature3-desc": "游戏、竞赛、虚拟活动和互动活动，自然地建立友谊。",
+                "languages-title": "🗣️ 支持的语言",
+                "stats-title": "📊 社区统计",
+                "stat1": "活跃成员",
+                "stat2": "国家",
+                "stat3": "日常连接",
+                "stat4": "语言",
+                "cta-title": "准备好连接了吗？",
+                "cta-description": "加入数千名已经找到惊人友谊和文化连接的阿拉伯人和亚洲人。您的下一个最好朋友可能只需一次点击！",
+                "start-journey": "开始您的旅程 ✨",
+                "learn-more": "了解更多 📖",
+                "footer-text": "一次建立一个友谊，在文化之间架起桥梁 🌉"
+            }
+        };
+
+        // Language switching functionality
+        let currentLang = 'en';
+
+        function updateLanguage(lang) {
+            currentLang = lang;
+            const elements = document.querySelectorAll('[data-translate]');
+            
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[lang] && translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+
+            // Update font family based on language
+            document.body.className = document.body.className.replace(/\b(arabic|korean|chinese|japanese|thai)\b/g, '');
+            
+            if (lang === 'ar') {
+                document.body.classList.add('arabic');
+                document.dir = 'rtl';
+            } else if (lang === 'ko') {
+                document.body.classList.add('korean');
+                document.dir = 'ltr';
+            } else if (lang === 'zh') {
+                document.body.classList.add('chinese');
+                document.dir = 'ltr';
+            } else if (lang === 'jp') {
+                document.body.classList.add('japanese');
+                document.dir = 'ltr';
+            } else if (lang === 'th') {
+                document.body.classList.add('thai');
+                document.dir = 'ltr';
+            } else {
+                document.dir = 'ltr';
+            }
+
+            // Update active language button
+            document.querySelectorAll('.language-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.querySelector(`[data-lang="${lang}"]`).classList.add('active');
+        }
+
+        // Language button event listeners
+        document.querySelectorAll('.language-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const lang = btn.getAttribute('data-lang');
+                updateLanguage(lang);
+            });
+        });
+
+
+
+        // Button functionality
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                if (this.textContent.includes('Start') || this.textContent.includes('ابدأ') || this.textContent.includes('시작') || this.textContent.includes('Simulan') || this.textContent.includes('始め') || this.textContent.includes('Mulai') || this.textContent.includes('เริ่ม') || this.textContent.includes('开始')) {
+                    // Start journey
+                    this.style.background = 'linear-gradient(45deg, #10b981, #3b82f6)';
+                    this.textContent = '🚀 Starting...';
+                    setTimeout(() => {
+                        const messages = {
+                            en: '🚀 Your Cultural Journey Begins!\n\nJoin our Public Channel for:\n• Daily cultural content\n• Friendship opportunities\n• Language practice\n• Traditional celebrations\n• Travel stories\n• Fun community activities\n\nReady to make friends across cultures?',
+                            ar: '🚀 رحلتك الثقافية تبدأ!\n\nانضم لقناتنا العامة للحصول على:\n• محتوى ثقافي يومي\n• فرص للصداقة\n• ممارسة اللغة\n• احتفالات تقليدية\n• قصص السفر\n• أنشطة مجتمعية ممتعة\n\nجاهز لتكوين أصدقاء عبر الثقافات؟',
+                            ko: '🚀 당신의 문화 여행이 시작됩니다!\n\n공개 채널에 참여하여:\n• 일일 문화 콘텐츠\n• 우정 기회\n• 언어 연습\n• 전통 축하\n• 여행 이야기\n• 재미있는 커뮤니티 활동\n\n문화를 넘나드는 친구를 만들 준비가 되셨나요?',
+                            ph: '🚀 Nagsisimula na ang Inyong Cultural Journey!\n\nSumali sa aming Public Channel para sa:\n• Araw-araw na cultural content\n• Pagkakataon sa pagkakaibigan\n• Language practice\n• Traditional celebrations\n• Mga kuwento sa paglalakbay\n• Masasayang community activities\n\nHanda na bang makipagkaibigan sa iba\'t ibang kultura?',
+                            jp: '🚀 あなたの文化的旅が始まります！\n\n公開チャンネルに参加して：\n• 日々の文化コンテンツ\n• 友情の機会\n• 言語練習\n• 伝統的な祝祭\n• 旅行の話\n• 楽しいコミュニティ活動\n\n文化を超えた友達を作る準備はできましたか？',
+                            id: '🚀 Perjalanan Budaya Anda Dimulai!\n\nBergabung dengan Channel Publik kami untuk:\n• Konten budaya harian\n• Kesempatan persahabatan\n• Latihan bahasa\n• Perayaan tradisional\n• Cerita perjalanan\n• Aktivitas komunitas yang menyenangkan\n\nSiap berteman lintas budaya?',
+                            th: '🚀 การเดินทางทางวัฒนธรรมของคุณเริ่มต้นแล้ว!\n\nเข้าร่วมช่องสาธารณะของเราสำหรับ:\n• เนื้อหาวัฒนธรรมรายวัน\n• โอกาสมิตรภาพ\n• การฝึกภาษา\n• การเฉลิมฉลองแบบดั้งเดิม\n• เรื่องราวการเดินทาง\n• กิจกรรมชุมชนที่สนุกสนาน\n\nพร้อมที่จะผูกมิตรข้ามวัฒนธรรมแล้วหรือยัง?',
+                            zh: '🚀 您的文化之旅开始了！\n\n加入我们的公共频道获取：\n• 日常文化内容\n• 友谊机会\n• 语言练习\n• 传统庆祝\n• 旅行故事\n• 有趣的社区活动\n\n准备好跨文化交友了吗？'
+                        };
+                        alert(messages[currentLang] || messages.en);
+                    }, 500);
+                }
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.hover-lift').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Continuously animated counter function
+        function startContinuousCounter(element) {
+            const baseTarget = parseInt(element.getAttribute('data-target'));
+            const suffix = element.getAttribute('data-suffix') || '';
+            let currentValue = baseTarget;
+            let direction = 1;
+            let animationSpeed = 50; // milliseconds
+
+            const animate = () => {
+                // Create random fluctuation
+                const fluctuation = Math.floor(Math.random() * (baseTarget * 0.1)); // 10% fluctuation
+                const change = Math.floor(Math.random() * 5) + 1; // Random change 1-5
+                
+                if (direction === 1) {
+                    currentValue += change;
+                    if (currentValue >= baseTarget + fluctuation) {
+                        direction = -1;
+                    }
+                } else {
+                    currentValue -= change;
+                    if (currentValue <= baseTarget - fluctuation) {
+                        direction = 1;
+                    }
+                }
+
+                // Format the number
+                let displayValue = currentValue;
+                if (baseTarget === 15000) {
+                    displayValue = Math.floor(currentValue / 1000);
+                }
+                
+                element.textContent = displayValue + suffix;
+                
+                // Add pulsing effect
+                element.style.transform = 'scale(1.05)';
+                setTimeout(() => {
+                    element.style.transform = 'scale(1)';
+                }, 100);
+
+                // Continue animation
+                setTimeout(animate, animationSpeed + Math.random() * 100);
+            };
+
+            animate();
+        }
+
+        // Start continuous animation for all counters
+        const startCounters = () => {
+            document.querySelectorAll('.counter').forEach(counter => {
+                if (!counter.classList.contains('animated')) {
+                    counter.classList.add('animated');
+                    counter.style.transition = 'transform 0.1s ease';
+                    startContinuousCounter(counter);
+                }
+            });
+        };
+
+        // Observe counters for animation
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    startCounters();
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.counter').forEach(counter => {
+            counterObserver.observe(counter);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97b1484c135e5bcd',t:'MTc1NzE5NjQ3OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
